@@ -3,7 +3,7 @@
 A small multi-page catalog where every product opens with a different page transition.
 Plain HTML and CSS: no JavaScript, no build step, no dependencies.
 
-**Live demo:** [**Live demo**](https://l1smer.github.io/css-view-transition/)
+[**Live demo**](https://l1smer.github.io/css-view-transition/)
 
 ## Which file does what
 
