@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lounge chair | CSS view transitions</title>
+  <meta name="description" content="A soft seat with a high back for long reading evenings.">
+  <link rel="icon" href="../images/mug.svg">
+  <style>
+    /* Turns page transitions on. Both pages need this rule. */
+    @view-transition {
+      navigation: auto;
+    }
+
+    /* Turns them off for people who prefer less motion. */
+    @media (prefers-reduced-motion: reduce) {
+      @view-transition {
+        navigation: none;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="product" style="background: #ffc83d">
+    <img src="../images/chair.svg" width="600" height="600" alt="Lounge chair">
+
+    <div class="details">
+      <a class="back" href="../index.html">← Catalog</a>
+      <h1>Lounge chair</h1>
+      <p class="price">$240</p>
+      <p>A soft seat with a high back for long reading evenings.</p>
+      <p><strong>Fade.</strong> The browser default. Turn transitions on and you get a cross-fade for free.</p>
+      <pre><code>@view-transition {
+  navigation: auto;
+}</code></pre>
+    </div>
+  </main>
+</body>
+</html>

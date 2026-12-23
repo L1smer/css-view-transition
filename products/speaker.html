@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speaker | CSS view transitions</title>
+  <meta name="description" content="Two drivers in one slim cabinet.">
+  <link rel="icon" href="../images/mug.svg">
+  <style>
+    /* Turns page transitions on. Both pages need this rule. */
+    @view-transition {
+      navigation: auto;
+    }
+
+    /* Turns them off for people who prefer less motion. */
+    @media (prefers-reduced-motion: reduce) {
+      @view-transition {
+        navigation: none;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../transitions/duplicate-name.css">
+</head>
+<body>
+  <main class="product" style="background: #d9d3c7">
+    <img class="speaker-photo" src="../images/speaker.svg" width="600" height="600" alt="Speaker">
+
+    <div class="details">
+      <a class="back" href="../index.html">← Catalog</a>
+      <h1>Speaker</h1>
+      <p class="price">$210</p>
+      <p>Two drivers in one slim cabinet.</p>
+      <img class="thumbnail speaker-photo" src="../images/speaker.svg" width="600" height="600" alt="Speaker thumbnail">
+      <p><strong>Broken: name used twice.</strong> The photo and its thumbnail share one name, so the browser skips the whole transition.</p>
+      <pre><code>/* two images on this page */
+.speaker-photo {
+  view-transition-name: speaker-photo;
+}</code></pre>
+    </div>
+  </main>
+</body>
+</html>

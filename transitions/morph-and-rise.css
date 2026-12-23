@@ -1,0 +1,21 @@
+/* Step 1: the photo morphs, same as in morph.css. */
+.mug-photo {
+  view-transition-name: mug-photo;
+}
+
+::view-transition-group(mug-photo) {
+  animation-duration: 0.6s;
+}
+
+/* Step 2: the text exists only on the product page, so it just enters. */
+.mug-details {
+  view-transition-name: mug-details;
+}
+
+::view-transition-new(mug-details) {
+  animation: rise 0.5s 0.4s ease-out both;
+}
+
+@keyframes rise {
+  from { translate: 0 60px; opacity: 0; }
+}

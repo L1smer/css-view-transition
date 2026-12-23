@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rubber plant | CSS view transitions</title>
+  <meta name="description" content="Three big leaves, one clay pot, and watering once a week.">
+  <link rel="icon" href="../images/mug.svg">
+  <style>
+    /* Turns page transitions on. Both pages need this rule. */
+    @view-transition {
+      navigation: auto;
+    }
+
+    /* Turns them off for people who prefer less motion. */
+    @media (prefers-reduced-motion: reduce) {
+      @view-transition {
+        navigation: none;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../transitions/zoom.css">
+</head>
+<body>
+  <main class="product" style="background: #7fdcab">
+    <img src="../images/plant.svg" width="600" height="600" alt="Rubber plant">
+
+    <div class="details">
+      <a class="back" href="../index.html">← Catalog</a>
+      <h1>Rubber plant</h1>
+      <p class="price">$35</p>
+      <p>Three big leaves, one clay pot, and watering once a week.</p>
+      <p><strong>Zoom.</strong> The new page grows from the center while the old one fades out.</p>
+      <pre><code>::view-transition-new(root) {
+  animation: zoom-in 0.6s;
+}
+
+@keyframes zoom-in {
+  from { scale: 0.5; opacity: 0; }
+}</code></pre>
+    </div>
+  </main>
+</body>
+</html>

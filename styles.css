@@ -1,0 +1,134 @@
+/* Only the look of the pages. All transitions live in the transitions folder. */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background: white;
+  color: #1d1b2e;
+  font: 18px/1.5 system-ui, sans-serif;
+}
+
+h1 {
+  font-size: clamp(36px, 5vw, 60px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid #1d1b2e;
+  outline-offset: 4px;
+  border-radius: 24px;
+}
+
+/* Catalog page */
+
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px 24px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 24px;
+}
+
+.intro {
+  align-self: center;
+}
+
+.intro p {
+  margin-top: 16px;
+}
+
+.card {
+  text-decoration: none;
+}
+
+.card h2 {
+  margin-top: 10px;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.card:hover h2 {
+  text-decoration: underline;
+}
+
+/* Product page */
+
+.product {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  min-height: 100vh;
+  padding: 24px max(24px, 50vw - 600px);
+}
+
+.details {
+  min-width: 0;
+}
+
+.details > * + * {
+  margin-top: 20px;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.back {
+  display: inline-block;
+  padding: 10px 0;
+  font-weight: 700;
+}
+
+pre {
+  overflow-x: auto;
+  padding: 20px;
+  border-radius: 16px;
+  background: #1d1b2e;
+  color: white;
+  font: 15px/1.6 ui-monospace, Consolas, monospace;
+}
+
+.thumbnail {
+  width: 96px;
+  border: 3px solid #1d1b2e;
+  border-radius: 16px;
+}
+
+/* Small screens */
+
+@media (max-width: 720px) {
+  .catalog {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 16px;
+    padding: 16px;
+  }
+
+  .intro {
+    grid-column: 1 / -1;
+  }
+
+  .product {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    align-content: start;
+    padding: 16px;
+  }
+}

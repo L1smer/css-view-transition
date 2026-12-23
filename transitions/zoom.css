@@ -1,0 +1,8 @@
+/* The new page grows from the center while the old one fades out. */
+::view-transition-new(root) {
+  animation: zoom-in 0.6s ease-out both;
+}
+
+@keyframes zoom-in {
+  from { scale: 0.5; opacity: 0; }
+}

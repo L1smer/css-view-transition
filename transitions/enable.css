@@ -1,0 +1,12 @@
+/* Turns page transitions on.
+   BOTH pages need this rule: the one you leave and the one you open. */
+@view-transition {
+  navigation: auto;
+}
+
+/* Turns them off for people who asked their system for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+}

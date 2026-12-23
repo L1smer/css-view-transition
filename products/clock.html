@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alarm clock | CSS view transitions</title>
+  <meta name="description" content="Two loud bells and no snooze button.">
+  <link rel="icon" href="../images/mug.svg">
+  <style>
+    /* Turns page transitions on. Both pages need this rule. */
+    @view-transition {
+      navigation: auto;
+    }
+
+    /* Turns them off for people who prefer less motion. */
+    @media (prefers-reduced-motion: reduce) {
+      @view-transition {
+        navigation: none;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../transitions/circle.css">
+</head>
+<body>
+  <main class="product" style="background: #7cc4ff">
+    <img src="../images/clock.svg" width="600" height="600" alt="Alarm clock">
+
+    <div class="details">
+      <a class="back" href="../index.html">← Catalog</a>
+      <h1>Alarm clock</h1>
+      <p class="price">$42</p>
+      <p>Two loud bells and no snooze button.</p>
+      <p><strong>Circle.</strong> The new page opens inside a growing circle.</p>
+      <pre><code>@keyframes open-circle {
+  from { clip-path: circle(0); }
+  to { clip-path: circle(75%); }
+}</code></pre>
+    </div>
+  </main>
+</body>
+</html>

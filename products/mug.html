@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stoneware mug | CSS view transitions</title>
+  <meta name="description" content="Holds 350 ml and keeps coffee warm to the last sip.">
+  <link rel="icon" href="../images/mug.svg">
+  <style>
+    /* Turns page transitions on. Both pages need this rule. */
+    @view-transition {
+      navigation: auto;
+    }
+
+    /* Turns them off for people who prefer less motion. */
+    @media (prefers-reduced-motion: reduce) {
+      @view-transition {
+        navigation: none;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../transitions/morph-and-rise.css">
+</head>
+<body>
+  <main class="product" style="background: #ff9ecb">
+    <img class="mug-photo" src="../images/mug.svg" width="600" height="600" alt="Stoneware mug">
+
+    <div class="details mug-details">
+      <a class="back" href="../index.html">← Catalog</a>
+      <h1>Stoneware mug</h1>
+      <p class="price">$18</p>
+      <p>Holds 350 ml and keeps coffee warm to the last sip.</p>
+      <p><strong>Morph and rise.</strong> The photo morphs first, then the text rises into place.</p>
+      <pre><code>::view-transition-new(mug-details) {
+  animation: rise 0.5s 0.4s both;
+}</code></pre>
+    </div>
+  </main>
+</body>
+</html>

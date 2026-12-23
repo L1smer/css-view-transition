@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS view transitions: product catalog</title>
+  <meta name="description" content="A product catalog where every product opens with a different CSS page transition.">
+  <link rel="icon" href="images/mug.svg">
+  <style>
+    /* Turns page transitions on. Both pages need this rule. */
+    @view-transition {
+      navigation: auto;
+    }
+
+    /* Turns them off for people who prefer less motion. */
+    @media (prefers-reduced-motion: reduce) {
+      @view-transition {
+        navigation: none;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="transitions/morph.css">
+  <link rel="stylesheet" href="transitions/morph-and-rise.css">
+</head>
+<body>
+  <main class="catalog">
+    <div class="intro">
+      <h1>Page transitions in CSS</h1>
+      <p>Every product opens with a different one.</p>
+    </div>
+
+    <a class="card" href="products/chair.html">
+      <img src="images/chair.svg" width="600" height="600" alt="">
+      <h2>Lounge chair</h2>
+      <p>Fade</p>
+    </a>
+
+    <a class="card" href="products/lamp.html">
+      <img src="images/lamp.svg" width="600" height="600" alt="">
+      <h2>Pendant lamp</h2>
+      <p>Slide</p>
+    </a>
+
+    <a class="card" href="products/plant.html">
+      <img src="images/plant.svg" width="600" height="600" alt="">
+      <h2>Rubber plant</h2>
+      <p>Zoom</p>
+    </a>
+
+    <a class="card" href="products/clock.html">
+      <img src="images/clock.svg" width="600" height="600" alt="">
+      <h2>Alarm clock</h2>
+      <p>Circle</p>
+    </a>
+
+    <a class="card" href="products/headphones.html">
+      <img class="headphones-photo" src="images/headphones.svg" width="600" height="600" alt="">
+      <h2>Headphones</h2>
+      <p>Morph</p>
+    </a>
+
+    <a class="card" href="products/mug.html">
+      <img class="mug-photo" src="images/mug.svg" width="600" height="600" alt="">
+      <h2>Stoneware mug</h2>
+      <p>Morph and rise</p>
+    </a>
+
+    <a class="card" href="products/backpack.html">
+      <img src="images/backpack.svg" width="600" height="600" alt="">
+      <h2>Backpack</h2>
+      <p>Broken: not turned on</p>
+    </a>
+
+    <a class="card" href="products/speaker.html">
+      <img src="images/speaker.svg" width="600" height="600" alt="">
+      <h2>Speaker</h2>
+      <p>Broken: name used twice</p>
+    </a>
+  </main>
+</body>
+</html>

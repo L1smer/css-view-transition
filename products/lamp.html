@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pendant lamp | CSS view transitions</title>
+  <meta name="description" content="A metal dome that throws warm light straight down on the table.">
+  <link rel="icon" href="../images/mug.svg">
+  <style>
+    /* Turns page transitions on. Both pages need this rule. */
+    @view-transition {
+      navigation: auto;
+    }
+
+    /* Turns them off for people who prefer less motion. */
+    @media (prefers-reduced-motion: reduce) {
+      @view-transition {
+        navigation: none;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../transitions/slide.css">
+</head>
+<body>
+  <main class="product" style="background: #ff8a70">
+    <img src="../images/lamp.svg" width="600" height="600" alt="Pendant lamp">
+
+    <div class="details">
+      <a class="back" href="../index.html">← Catalog</a>
+      <h1>Pendant lamp</h1>
+      <p class="price">$89</p>
+      <p>A metal dome that throws warm light straight down on the table.</p>
+      <p><strong>Slide.</strong> The old page leaves to the left, the new one comes in from the right.</p>
+      <pre><code>::view-transition-old(*) {
+  animation: slide-out 0.6s;
+}
+
+::view-transition-new(root) {
+  animation: slide-in 0.6s;
+}</code></pre>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,24 @@
+/* The whole product page gets its own name, so it's painted above the old page. */
+.product {
+  view-transition-name: page;
+}
+
+/* The old page stays still. */
+::view-transition-old(*) {
+  animation: none;
+}
+
+/* The product page opens on top of it, inside a growing circle. */
+::view-transition-new(page) {
+  animation: open-circle 0.8s ease-in-out both;
+}
+
+@keyframes open-circle {
+  from { clip-path: circle(0); }
+  to { clip-path: circle(75%); }
+}
+
+/* Hides the empty background of the new page, or it would cover the old one. */
+::view-transition-new(root) {
+  display: none;
+}

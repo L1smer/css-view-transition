@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Headphones | CSS view transitions</title>
+  <meta name="description" content="Closed cups, a padded band, and thirty hours on one charge.">
+  <link rel="icon" href="../images/mug.svg">
+  <style>
+    /* Turns page transitions on. Both pages need this rule. */
+    @view-transition {
+      navigation: auto;
+    }
+
+    /* Turns them off for people who prefer less motion. */
+    @media (prefers-reduced-motion: reduce) {
+      @view-transition {
+        navigation: none;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../transitions/morph.css">
+</head>
+<body>
+  <main class="product" style="background: #c3a6ff">
+    <img class="headphones-photo" src="../images/headphones.svg" width="600" height="600" alt="Headphones">
+
+    <div class="details">
+      <a class="back" href="../index.html">← Catalog</a>
+      <h1>Headphones</h1>
+      <p class="price">$159</p>
+      <p>Closed cups, a padded band, and thirty hours on one charge.</p>
+      <p><strong>Morph.</strong> Both photos share one name, so the small one grows into the big one.</p>
+      <pre><code>.headphones-photo {
+  view-transition-name: headphones-photo;
+}</code></pre>
+    </div>
+  </main>
+</body>
+</html>

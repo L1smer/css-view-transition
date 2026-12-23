@@ -1,0 +1,6 @@
+/* BROKEN ON PURPOSE: the product page has two images with this class,
+   so one name is used twice and the browser skips the whole transition.
+   Fix: give the name to one image only. */
+.speaker-photo {
+  view-transition-name: speaker-photo;
+}

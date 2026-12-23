@@ -1,0 +1,9 @@
+/* The catalog photo and the product page photo share one name,
+   so the browser moves and resizes the first into the second. */
+.headphones-photo {
+  view-transition-name: headphones-photo;
+}
+
+::view-transition-group(headphones-photo) {
+  animation-duration: 0.6s;
+}
