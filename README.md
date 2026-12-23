@@ -3,7 +3,7 @@
 A small multi-page catalog where every product opens with a different page transition.
 Plain HTML and CSS: no JavaScript, no build step, no dependencies.
 
-**Live demo:** https://l1smer.github.io/css-view-transitions/ (after GitHub Pages is enabled, see below)
+**Live demo:** https://l1smer.github.io/css-view-transitions
 
 ## Which file does what
 
@@ -48,8 +48,3 @@ or
 ```
 python -m http.server 8000
 ```
-
-## Publish with GitHub Pages
-
-1. Create a repository named `css-view-transitions` and push this folder to it.
-2. Go to **Settings → Pages**, choose **Deploy from a branch**, pick `main` and `/ (root)`, then **Save**.
